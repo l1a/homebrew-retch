@@ -38,8 +38,8 @@
 class Retch < Formula
   desc "Fast, feature-rich system information fetcher"
   homepage "https://github.com/l1a/retch"
-  url "https://github.com/l1a/retch/archive/refs/tags/v0.37.3.tar.gz"
-  sha256 "becb13dac09e146d5c8365551de62110b0513d431d1c853111ead67cd8740e40"
+  url "https://github.com/l1a/retch/archive/refs/tags/v0.37.6.tar.gz"
+  sha256 "7ea646516b8b2ceb377666b0f560b658f163eda405ae0aac2eecd04df5141306"
   license "GPL-3.0-or-later"
   head "https://github.com/l1a/retch.git", branch: "main"
 
